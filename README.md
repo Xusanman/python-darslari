@@ -1,2 +1,2 @@
-# python-darslari
+# python-darslar
 Ushbu repository Anvar Narzullayev'ning "Python dasturlash asoslari" darslarini o'rganish davomida yozilgan
